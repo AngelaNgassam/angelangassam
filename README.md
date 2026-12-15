@@ -6,6 +6,8 @@
 
 Développeuse junior web et mobile, future ingénieure en informatique.
 
+[![Portfolio](https://img.shields.io/badge/%F0%9F%9A%80_Voir_mon_portfolio-B4492D?style=for-the-badge)](https://portfolioprostagealternance.vercel.app/)
+
 [![CV Stage](https://img.shields.io/badge/%F0%9F%93%84_T%C3%A9l%C3%A9charger_mon_CV_Stage-2E9EF7?style=for-the-badge)](https://github.com/AngelaNgassam/AngelaNgassam/raw/main/CV_Stage_Angela_NGASSAM.pdf)
 [![CV Alternance](https://img.shields.io/badge/%F0%9F%93%84_T%C3%A9l%C3%A9charger_mon_CV_Alternance-2E9EF7?style=for-the-badge)](https://github.com/AngelaNgassam/AngelaNgassam/raw/main/CV_Alternance_Angela_NGASSAM.pdf)
 
