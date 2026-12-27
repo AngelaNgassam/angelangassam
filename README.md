@@ -2,7 +2,7 @@
 
 # Angela NGASSAM
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=620&lines=D%C3%A9veloppeuse+full+stack+web+et+mobile;%C3%89tudiante+en+cycle+ing%C3%A9nieur+informatique;Stage+cloud+et+DevOps+d%C3%A8s+mai+2027;Alternance+d%C3%A8s+septembre+2027" alt="Développeuse full stack web et mobile, étudiante en année préparatoire au cycle ingénieur en informatique, à la recherche d’un stage en cloud et DevOps à partir du 10 mai 2027, puis d’une alternance" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=620&lines=D%C3%A9veloppeuse+full+stack+web+et+mobile;%C3%89tudiante+en+cycle+ing%C3%A9nieur+informatique;Stage+cloud+et+DevOps+d%C3%A8s+mai+2027;Alternance+d%C3%A8s+septembre+2027" alt="Développeuse full stack web et mobile, étudiante en année préparatoire au cycle ingénieur en informatique, à la recherche d’un stage en cloud/DevOps ou en développement logiciel à partir du 10 mai 2027, puis d’une alternance" />
 
 Développeuse junior web et mobile, future ingénieure en informatique.
 
@@ -23,7 +23,7 @@ Je suis étudiante en classe préparatoire au cycle ingénieur informatique au C
 
 J'ai réalisé des projets web et mobile en contexte académique et professionnel : API REST avec Django et Node.js, interfaces React et Angular, application mobile Flutter, ainsi que des jeux en C#. J'ai aussi écrit des pipelines CI/CD avec GitHub Actions et conteneurisé des applications avec Docker. Aujourd'hui, je renforce mes bases en développement logiciel, en qualité du code, en conteneurisation, en intégration continue et en supervision, avec l'objectif de devenir ingénieure cloud, puis de me spécialiser dans la sécurité du cloud.
 
-**Je recherche un stage en cloud, DevOps ou en développement logiciel à partir du 10 mai 2027,
+**Je recherche un stage en cloud/DevOps ou en développement logiciel à partir de mai 2027,
 puis une alternance de septembre 2027 à septembre 2030.**
 
 ## Compétences
